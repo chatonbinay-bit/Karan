@@ -1,0 +1,6 @@
+{
+  "name": "Bimal Medical Hall",
+  "description": "Medical store inventory, billing, supplier, staff, and customer ordering app for Bimal Medical Hall, Dewapur, Barauli, Gopalganj, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

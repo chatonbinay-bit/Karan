@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bimal Medical Hall</string>
+    <string name="shop_name">Bimal Medical Hall</string>
+    <string name="shop_address">Dewapur, Barauli, Gopalganj, Bihar, India</string>
+    <string name="customer_portal_label">Customer Store • ग्राहक सेवा</string>
+    <string name="admin_portal_label">Admin Panel • प्रबंधन</string>
+    <string name="demo_badge_label">DEMO</string>
+    <string name="rx_required_notice">Prescription Required (Schedule H / Rx). Dispensing requires review and approval by a qualified registered pharmacist under Indian Pharmacy Laws.</string>
+    <string name="expired_blocked_notice">Expired medicine — blocked from sale.</string>
+</resources>
